@@ -1,0 +1,9 @@
+.venv/
+.pycache/
+__pycache__/
+.DS_Store
+.env
+node_modules/
+.tools/
+mindgear-xw/backend/.env.save
+mindgear-xw/backend/.env

@@ -1,0 +1,35 @@
+{
+  "type": "object",
+  "required": [
+    "source_title",
+    "estimated_level",
+    "difficulty_reasons",
+    "main_idea_candidates",
+    "keywords",
+    "vocabulary",
+    "evidence_sentences",
+    "logic_relations",
+    "author_purpose",
+    "perspectives",
+    "questions",
+    "mind_map",
+    "answer_track_prompts",
+    "misconception_risks"
+  ],
+  "properties": {
+    "source_title": { "type": "string" },
+    "estimated_level": { "type": "string" },
+    "difficulty_reasons": { "type": "array", "items": { "type": "string" } },
+    "main_idea_candidates": { "type": "array", "items": { "type": "string" } },
+    "keywords": { "type": "array", "items": { "type": "string" } },
+    "vocabulary": { "type": "array" },
+    "evidence_sentences": { "type": "array" },
+    "logic_relations": { "type": "array" },
+    "author_purpose": { "type": "string" },
+    "perspectives": { "type": "array", "items": { "type": "string" } },
+    "questions": { "type": "array", "maxItems": 10 },
+    "mind_map": { "type": "object" },
+    "answer_track_prompts": { "type": "array", "minItems": 2, "maxItems": 3 },
+    "misconception_risks": { "type": "array", "items": { "type": "string" } }
+  }
+}
